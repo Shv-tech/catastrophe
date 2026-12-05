@@ -1,0 +1,46 @@
+{
+  "name": "catastrophe",
+  "version": "1.0.0",
+  "description": "One click and an orange cat walks onto any website and knocks everything off. Plus gravity, earthquakes, a black hole and 1999 mode.",
+  "license": "MIT",
+  "author": "Shaurya Verma (SHV Groups)",
+  "homepage": "https://github.com/Shv-tech/catastrophe",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Shv-tech/catastrophe.git"
+  },
+  "keywords": [
+    "cat",
+    "chaos",
+    "bookmarklet",
+    "chrome-extension",
+    "gravity",
+    "fun",
+    "web-toy"
+  ],
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/build.mjs --watch",
+    "serve": "node scripts/serve.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "matter-js": "^0.20.0"
+  },
+  "devDependencies": {
+    "@types/matter-js": "^0.19.8",
+    "esbuild": "^0.28.2",
+    "typescript": "^5.9.0"
+  },
+  "config": {
+    "site": "https://shv-tech.github.io/catastrophe/"
+  },
+  "files": [
+    "dist",
+    "src",
+    "extension",
+    "site",
+    "scripts"
+  ]
+}

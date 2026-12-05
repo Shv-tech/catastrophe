@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect x="4" y="4" width="120" height="120" rx="30" fill="#211711"/>
+  <g transform="translate(64 72) scale(2.05)">
+    <path d="M-20,-6 L-16,-31 L-2,-19 Z" fill="#F6A243" stroke="#4A2410" stroke-width="2.6" stroke-linejoin="round"/>
+    <path d="M20,-6 L16,-31 L2,-19 Z" fill="#F6A243" stroke="#4A2410" stroke-width="2.6" stroke-linejoin="round"/>
+    <path d="M-15.5,-11 L-13.6,-25 L-6,-18 Z" fill="#F59BA6"/>
+    <path d="M15.5,-11 L13.6,-25 L6,-18 Z" fill="#F59BA6"/>
+    <ellipse cx="0" cy="0" rx="22.5" ry="20.5" fill="#F6A243" stroke="#4A2410" stroke-width="2.6"/>
+    <g stroke="#D7742A" stroke-width="2.6" stroke-linecap="round"><path d="M-6.5,-19 L-5,-13"/><path d="M0,-20.4 L0,-13.5"/><path d="M6.5,-19 L5,-13"/></g>
+    <ellipse cx="0" cy="10" rx="10.5" ry="7.2" fill="#FFE9CF"/>
+    <ellipse cx="-8" cy="1" rx="4.3" ry="5" fill="#2A170C"/>
+    <ellipse cx="8" cy="1" rx="4.3" ry="5" fill="#2A170C"/>
+    <circle cx="-6.6" cy="-0.8" r="1.7" fill="#fff"/>
+    <circle cx="9.4" cy="-0.8" r="1.7" fill="#fff"/>
+    <path d="M-2.8,6.2 L2.8,6.2 L0,9.6 Z" fill="#F59BA6"/>
+    <path d="M0,9.6 Q-2.6,13 -5.4,10.8 M0,9.6 Q2.6,13 5.4,10.8" fill="none" stroke="#4A2410" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+</svg>
