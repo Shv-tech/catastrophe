@@ -51,16 +51,35 @@ Press `Esc` and the page goes back to exactly how it was. Nobody has to know.
 
 **Bookmarklet.** Open the [site](https://shv-tech.github.io/catastrophe/), drag the "catastrophe" button to your bookmarks bar, click it on any page. Click again to turn it off. The whole script lives inside the bookmark, so it works on sites that block outside scripts, including X and GitHub.
 
-**Chrome extension.** Heading to the Chrome Web Store soon. Until then:
+**Chrome extension** (also works in Edge, Brave and Arc). It's waiting in line for the Chrome Web Store. Until then it's four steps and about thirty seconds.
 
-```bash
-git clone https://github.com/Shv-tech/catastrophe.git
-cd catastrophe
-npm install
-npm run build
-```
+**1. Download and unzip.** Get **[catastrophe-extension.zip](https://github.com/Shv-tech/catastrophe/releases/latest/download/catastrophe-extension.zip)**. On Windows, right-click it and pick *Extract All*. On a Mac, double-click it. Move the folder somewhere you won't tidy up later, like Documents, because Chrome runs the extension from that folder.
 
-Go to `chrome://extensions`, turn on Developer mode, click **Load unpacked** and pick `dist/extension`. Then click the icon on any page, or press `Alt` + `Shift` + `C`.
+<img src="media/install/step-1-unzip.png" width="760" alt="Unzip catastrophe-extension.zip. The folder you want is the one with manifest.json directly inside.">
+
+**2. Turn on Developer mode.** Paste `chrome://extensions` into the address bar (`edge://extensions` in Edge, `brave://extensions` in Brave) and flip the switch in the top right. In Edge the switch is in the left sidebar.
+
+<img src="media/install/step-2-developer-mode.png" width="760" alt="The Developer mode switch in the top right of chrome://extensions">
+
+**3. Load it.** Click **Load unpacked** and choose the folder from step 1.
+
+<img src="media/install/step-3-load-unpacked.png" width="760" alt="The Load unpacked button appears after turning on Developer mode">
+
+**4. Done.** The cat shows up in your extensions. Click the puzzle-piece icon in the toolbar and pin it so it's one click away. Open any website, click the cat icon (or press `Alt` + `Shift` + `C`), and watch. Click it again to make it leave.
+
+<img src="media/install/step-4-done.png" width="760" alt="catastrophe installed on the extensions page">
+
+<details>
+<summary>Something went wrong?</summary>
+
+- **"Manifest file is missing or unreadable"**: you picked the folder one level too high. Open it and pick the folder that has `manifest.json` directly inside.
+- **It stopped working after a while**: the folder got deleted or moved. Unzip it again somewhere permanent and load it again.
+- **Chrome warns about "developer mode extensions" on startup**: that's normal for anything not installed from the store. Close the warning. It'll go away once the store version is out.
+- **Nothing happens on some pages**: Chrome blocks every extension on its own pages (`chrome://` pages, the Web Store, the New Tab page). Try it on a normal website.
+
+</details>
+
+Building it yourself instead? `npm install && npm run build`, then load `dist/extension`.
 
 It only asks for `activeTab` and `scripting`, which means it can touch a tab when you click the icon and that's it. It doesn't read anything, and it doesn't phone home. The cat doesn't have a phone.
 

@@ -1,0 +1,27 @@
+name: Build extension for release
+
+# Publish a release on GitHub and this attaches catastrophe-extension.zip to it.
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - name: Zip the extension
+        run: cd dist/extension && zip -r ../../catastrophe-extension.zip .
+      - name: Attach to the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload "${{ github.event.release.tag_name }}" catastrophe-extension.zip --clobber
